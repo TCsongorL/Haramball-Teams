@@ -62,5 +62,21 @@ p {
 }
 
 .clear {
-    clear: both;
+    clear: right;
+    padding-bottom: 150px;
+}
+
+.teams {
+    
+    
+}
+
+
+.kep { 
+    padding-left: 500px;
+    
+}
+
+.kepleiras {
+    padding-right: 700px;
 }
