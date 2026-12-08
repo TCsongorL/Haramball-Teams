@@ -1,0 +1,19 @@
+.csapat {
+    padding: 20px;
+}
+
+.cimerek {
+    float: left;
+    width: 200px;
+    margin-right: 30px;
+    margin-bottom: 10px;
+}
+
+.cimerkep {
+    width: 100%;
+    height: auto;
+}
+
+.kepleiras p {
+    margin-top: 0;
+}

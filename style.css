@@ -55,28 +55,80 @@ text-align: center;
 
 body {
     padding-top: 15px;
+    background-color: #20252D;
 }
 
-p {
+/* p {
     text-align: justify;
-}
+} */
 
 .clear {
     clear: right;
     padding-bottom: 150px;
 }
 
-.teams {
-    
-    
+
+
+
+
+
+
+
+.fodiv {
+    background-color: #F4F4F0;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+    margin-right: 30px;
+    padding-left: 30px;
+    padding-bottom: 30px;
+    display: flow-root;
+}
+
+h1 {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.link {
+    border: 3px  solid orange;
+    padding: 10px;
+    margin: 10px;
+    margin-left: 700px;
+    margin-right: 700px;
+}
+
+.link p {
+    text-align: center;
+    font-size: 20px;
+}
+
+.link:hover {
+    background-color: orange;
+    scale: 1.1;
+}
+
+.link a:hover{
+    color: white;
+}
+
+.leiras {
+    border: 3px solid #20252D;
+    margin-left: 250px;
+    margin-right: 250px;
+}
+
+.leiras li {
+    text-align: justify;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#fooldal-kep{
+    margin-top: 20px;
 }
 
 
-.kep { 
-    padding-left: 500px;
-    
-}
-
-.kepleiras {
-    padding-right: 700px;
+.aldiv {
+    border: 3px solid #20252D;
 }
